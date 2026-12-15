@@ -1,0 +1,2354 @@
+Dar_concise_direct_EN.tex   SHA-256  f900211388fee1724c0b44ec12c4df4b2cbc156df91ab6d1f2a5405fdeadd605
+paper.ndjson                SHA-256  21653711fdae75868aa9f7f8061cc5198277c08366896c1ce80950ef8ce9fe11
+Modules including Paper      1015
+Named audit entries          1039
+Lean source lines            93557
+Proof lines excluding audit  92516
+Named entries comprise 1,037 theorems and two geometric constructions.
+All project modules built from source using pinned dependencies.
+No local axioms, placeholders or native evaluation shortcuts in the proof.
+
+[Primary results]
+'Paper.dar_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.dar_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.dar_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.dar_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.dar_even_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.dar_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Extended verification]
+All modules replayed successfully. Six proof-term checks passed.
+After interruption, restarted module replay from the first module (two worker threads).
+Export and proof-term checks ran separately on the same build. Exit status 0 denotes success.
+
+[Proof export inventory]
+Export tool                  lean4export 3.1.0
+Format                       3.1.0
+Export SHA-256               21653711fdae75868aa9f7f8061cc5198277c08366896c1ce80950ef8ce9fe11
+Named entries with values    1039/1039
+Theorem entries              1037
+Definition entries           2
+Declared axioms              Classical.choice, Quot.sound, propext
+
+Selected names with type and proof expression IDs
+Paper.dar_A  thm  type=4442765  value=12590549
+Paper.dar_B  thm  type=4442406  value=12590546
+Paper.dar_C  thm  type=13169569  value=13169581
+Paper.dar_stability  thm  type=13179190  value=13184728
+Paper.dar_even_sharp  thm  type=13194106  value=13194995
+Paper.dar_conjecture  thm  type=13195159  value=13195991
+
+[Extracted source validation]
+Source files identical to the tested package. Rebuilt the entry module using the freshly built local dependencies.
+All build targets up-to-date after rehash. Both full lists of named axiom checks match.
+Entry artifacts match byte for byte after rebuilding.
+8bf924b11e9b0474b82be79962443a1a4918e34f59b728524cb8bfd4c67fa053  Paper.olean
+424a99b1524e1d2544b674c5264d30ad6fa3953359a2a6c7ed7bbdbeb1b0ca73  Paper.olean.private
+f154d1fd25e13adb5c8843a266d40792b8a75bada7474044d57d721a929250ff  Paper.olean.server
+
+[All project declarations, including auxiliary definitions]
+Project modules                         1015
+Local declarations including generated  11878
+Theorem constants including generated    7831
+Transitive declarations inspected       86762
+Project axioms or unsafe declarations    0
+Axioms from the Lean index               propext, Classical.choice, Quot.sound
+Axioms from the direct traversal         propext, Classical.choice, Quot.sound
+
+[Cross-check of theorem statements]
+Additional local restatements checked by Lean using Mathlib notation for the formulas.
+The first seven use separate formulas. The last rechecks the public Dar theorem. Optional audit sources are included at the end.
+'FormulaCheck.A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormulaCheck.B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormulaCheck.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormulaCheck.C_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormulaCheck.C_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormulaCheck.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormulaCheck.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.dar_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[Local executable SHA-256]
+d1d9c26a539f54fe839d2aa7760bf1ac1dd76a30b26e2c9684bebf2900038fcf  lean
+d2d63c80ca10bd2cc9557d11d59221b95c6eefb078c9652a11ef887ab8a068a5  lake
+01327b83d6a69dbc84fa04fd671c61068b2f074e51d1bf607bf6a6b9aed5339e  leanexport
+d70e645ea2b0e597d0ff4cf67aa0c268483fac0b5b2b991ca2d4cd7fb78ab73c  leanchecker
+85be1ed043c3eb92e5260126eeb6c1b7129757dde1280a390e2c39a538cc85b5  leanchecker-paranoid
+5d9522abac7f701e7b5324c96b0be5b0091d5d557b558d2a023d950688eccdea  lean4lean
+b5a75a50d07b06a25b3ddb9519144ebdeed8e0f3489222c88ba4049dfe8ce627  nanoda_bin
+ea4213f72b8c124c1fe1802ae85a16fe60f6cdd73c3ede7bd38d07fdbab924b8  con-ron
+4dc91239adc01a07a8d974bad720d68a316ed21aef73847bb74a191696304e34  con-leche
+
+[Pinned package revisions]
+56a005855ea17e0b0958f73ec801ae140b0a1679  mathlib
+dfa4f38190d07c37e315953e08b90fe2d95b3c24  plausible
+d6b4c7be5be75ec4917c873ac50c756dc1436372  LeanSearchClient
+a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93  importGraph
+df72b022e558978a1c50264cfc4d7fec86fa8e04  proofwidgets
+4a174c490d8707121c4a9290800489f105d85e07  aesop
+dce0ad79c486cb1fb504af04f953c3466b0c6db8  Qq
+66e469188fe07963e5cf666c7d4433f45b8131c5  batteries
+c24fe6078c630e89b489bffe59b3e20ac30d12c8  Cli
+
+[toolchain.log]
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+
+[results.txt]
+toolchain  0
+build  0
+axioms  0
+export  0
+leanchecker  0
+paranoid  0
+lean4lean  0
+nanoda  0
+ron  0
+leche  0
+replay  0
+
+[axioms.log]
+'Paper.dar_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.dar_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.dar_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.dar_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.dar_even_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.dar_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.psi_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.unique_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.psi_eq_volume_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.image_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.psi_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.tilt_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.A_of_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.stability_of_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.all_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.SectionSpace.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.SectionSpace.ratio_limsup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.invariant_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.equivalences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Energy.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Energy.squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Energy.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Candidate.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.John.equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Candidate.round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Selection.blaschke' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Selection.volume_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.proposition_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Extremal.no_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Extremal.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.CutFamily.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.CutFamily.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.CutFamily.optimized_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.CutFamily.variation_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.CutFamily.log_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.CutFamily.open_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Scalar.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Scalar.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.CutFamily.Regular.uniform_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Test.loss_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Test.avg_surface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Extremal.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Frame.Normal.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Frame.Normal.upper_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Frame.Normal.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.proposition_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Plane.Corner.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Plane.smooth_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Plane.smooth_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Plane.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Plane.subadditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.corollary_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Rotation.patches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Rotation.signed_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Zonoid.Density.isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Zonoid.Design.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Zonoid.Design.face_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Zonoid.Limit.hausdorff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DirectionsLemma.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DirectionsLemma.layer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DirectionsLemma.null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Zonoid.Design.exception_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Zonoid.Design.exists_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Padded.nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Padded.lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Padded.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Gauge.C1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Gauge.in_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Gauge.regular_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Extremal.perturbations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Admissible.approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Admissible.bodies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Admissible.padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Admissible.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Admissible.gap_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DirectionsLemma.almost_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Frame.generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Frame.Lifts.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Frame.Lifts.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Frame.Lifts.summands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Frame.Lifts.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.base_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.root_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.lift_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.lift_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.fiber_surface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.on_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.common_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.Weighted.local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Exterior.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Exterior.add_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Exterior.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Frame.descend_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Frame.Generic.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Frame.Generic.identifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.reading_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.measured_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.by_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.next_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.approximates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.Approximation.hausdorff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Face.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Face.point_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Selection.project_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Selection.normal_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Selection.point_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.Approximation.record_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.Approximation.sample_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.Approximation.kept_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.Approximation.part_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.Approximation.local_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.proposition_4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Label.Compare.integrals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.optimized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pair.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.power_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.power_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pair.copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pair.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.thin_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.thin_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.thin_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pair.weak_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.factor_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pair.exp_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.lemma_9_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.normal_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.normal_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.cone_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.normal_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.cone_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.active_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.weighted_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pair.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pair.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pair.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.blend_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.constant_blend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.coincide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pair.central_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.proposition_9_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.active_determines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pair.pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pencil.listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pencil.geometric_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pencil.geometric_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pencil.initial_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Moments.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Moments.complex_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Moments.block_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Moments.entire_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Moments.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Moments.implicit_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Moments.minimum_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pencil.analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pencil.power_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pair.inward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pair.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pair.summands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pencil.Power.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pencil.Power.domain_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pencil.full_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Coordinates.basis_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pencil.normal_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pencil.dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pencil.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pencil.product_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.Pair.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.weighted_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Oblique.psi_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.projected_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.centered_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.product_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.product_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.translated_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.product_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Model.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Model.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.both_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.ordinary_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Equality.ordinary_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.weighted_of_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ordinary_of_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.C_of_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Hull.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.common_extremes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.common_boundary_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.product_not_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Model.strict_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.stability_of_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.Scales.optimize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.margin_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.compare_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.strict_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.zero_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.marked_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.line_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.no_full_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.positive_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.gain_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.strict_for_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.end_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.lift_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.Mix.inv_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.Mixing.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.Mixing.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.inv_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.inv_log_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.Mixing.energy_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.above_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.energy_degree_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.log_minor_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.average_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.reduce_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.simple_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.SectionData.two_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.SectionData.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.SectionData.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.SectionData.log_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.SectionData.Regular.weighted_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.SectionData.lemma_6_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.SectionData.cell_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.lift_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.point_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.jacobian_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.point_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.mean_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.SectionData.PositiveRay.floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.SectionData.transported_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.SectionData.Regular.weighted_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Cells.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Cells.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Cells.label_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Cells.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Cells.Partition.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Cells.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Cells.mass_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Cells.match_masses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Cells.Partition.match_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Triangle.marginal_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Triangle.total_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Triangle.cdf_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Triangle.quantile_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Triangle.quantile_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Triangle.last_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Triangle.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Triangle.last_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Triangle.product_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Triangle.knothe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Triangle.Substitute.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Cells.Partition.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Cells.Partition.Matching.sum_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Cells.Partition.Matching.target_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Cells.Estimates.integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Cells.Estimates.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Cells.exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Cells.Estimates.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.chart_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FaceGrowth.Faces.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FaceGrowth.initial_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FaceGrowth.growth_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FaceGrowth.on_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Growth.projected_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FaceGrowth.Chart.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FaceGrowth.almost_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FaceGrowth.sum_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FaceGrowth.strict_sum_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FaceGrowth.finite_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FaceGrowth.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.FaceGrowth.exclude_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.B_of_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.hodge_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.hodge_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.cofactor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.density_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.density_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Homogeneous.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Homogeneous.value_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Homogeneous.limit_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Homogeneous.value_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Homogeneous.coefficient_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Homogeneous.HasPositive.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Homogeneous.smooth_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Homogeneous.constant_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Homogeneous.positive_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.root_concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.positive_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Family.Tests.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Family.Tests.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Family.Tests.semidefinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.second_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Jet.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Family.Samples.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Family.Samples.mixing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Family.Samples.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Family.Samples.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.graph_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.Bound.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.joint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.spatial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.regularized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.pull_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.energy_on_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Generators.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Generators.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Generators.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Generators.Axes.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Generators.Axes.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Generators.Axes.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Generators.cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Generators.Axes.total_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Generators.Axes.inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.ae_measure_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.fiber_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Presents.fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.three_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Piece.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Generators.Axes.projected_combo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Generators.Axes.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Piece.charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Piece.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.pick_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Split.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.finite_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.FaceBorel.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.FaceBorel.one_to_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.FaceBorel.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.FaceBorel.axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Samples.combination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Samples.basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Generators.padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.padded_of_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Split.section_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Split.lift_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.disk_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Split.cut_padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Split.section_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Split.singleton_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.shifted_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.segment_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.valid_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.measurable_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.normal_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.gradient_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.local_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.ae_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.dense_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.derivative_ae_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.hessian_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coef.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coef.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.density_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.matrix_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.signed_ac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.entry_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Field.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Field.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Field.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coefficients.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.signed_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.active_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.valid_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.standard_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.change_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.inverse_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.identify_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.remove_cosine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.bounded_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.rays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.sample_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.decode_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.lift_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.lift_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.row_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.area_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.fiber_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.sheet_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.finite_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.presents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.right_hessian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.agreement_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.hessian_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.facet_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.facet_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.conclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.proposition_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.to_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.integrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.matrix_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.energy_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.finite_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.reduce_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.slope_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.normal_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.proposition_6_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.partition_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.normal_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.spherical_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.normal_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.extension_independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.principal_curvatures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.to_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.unit_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.radial_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.sphere_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.gauss_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.pull_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.shape_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.positive_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.graph_element' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.almost_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.principal_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.B_of_normal_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Selection.ball_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Selection.inside_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Minors.smooth_stokes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Minors.dir_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Minors.smooth_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Minors.smooth_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Minors.stokes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Minors.smooth_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Minors.stokes_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Minors.weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Minors.weak_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Minors.weak_vary_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coef.weak_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.pull_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.jet_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.uniform_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.tested_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.compact_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.inner_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.polynomial_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.top_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.support_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.radii_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.radii_combination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.smooth_tested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.smooth_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.smooth_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Forms.polynomial_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Rotations.turn_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Rotations.avg_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Rotations.displacement_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Rotations.round_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Rotations.round_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.top_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.atom_bm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.join_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.join_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.SubMass.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.atomic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.pushed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.moment_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.work_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.maximize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.Maximizer.law_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.Cuts.MidCase.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.weak_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.surface_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.weak_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.Realizes.exact_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.joint_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.Mesh.nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.Mesh.move_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.Correction.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.Correction.weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.polytope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.Mesh.polytopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.area_bm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.RootOrder.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.RootOrder.map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.RootOrder.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.RootOrder.densities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.Slices.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.Slices.le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Area.Slices.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.slope_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.zero_bm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.scalar_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.scalar_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.roots_of_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Change.null_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Change.regular_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Change.almost_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.round_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.Planes.rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.Planes.face_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.Planes.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.Planes.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.Planes.top_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.Planes.top_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.Planes.maximizing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.Planes.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.Planes.visible_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.Planes.partial_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.Planes.integrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.Planes.slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.planes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.determinant_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.adapt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.Planes.row_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Tilted.Planes.joint_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.simple_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.scalar_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Upper.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Nerve.up_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Nerve.lower_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Nerve.contract_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Nerve.adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Nerve.Complex.nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Nerve.Complex.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Nerve.Caps.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Nerve.Caps.nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Nerve.Caps.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DeRham.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DeRham.exterior_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DeRham.homotopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DeRham.homotopy_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DeRham.Current.fill_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DeRham.Current.fill_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Nerve.Caps.Partition.pair_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Nerve.Caps.Partition.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Nerve.Caps.equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DeRham.Current.Cycle.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DeRham.Detected.lt_of_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DeRham.SphereChart.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Collar.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Collar.centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Collar.sheltered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Collar.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Collar.below_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DeRham.Current.BoundedOn.pushforward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DeRham.Period.not_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DeRham.Current.BoundedOn.spherical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Collar.contactEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Collar.cohomology' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Admissible.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.lemma_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.B_of_closed_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.eps_iot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.slot_dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.comm_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.curvature_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Jet.commutator_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Jet.weitzenbock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Jet.cartan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.coefficients_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.comp_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.rep_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.rep_wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.rep_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.velocity_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.metric_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.insertion_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.positive_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.weighted_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Jet.metric_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Jet.bochner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Jet.neumann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Jet.weighted_bochner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Jet.cut_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Field.Valid.curvature_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Field.Valid.divergence_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Field.integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Field.Valid.integration_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Field.Valid.operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Field.CoClosed.approximate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Field.weak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Blur.young' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Blur.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Blur.approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Blur.friedrichs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Blur.Weak.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Quadratic.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Field.closed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Field.coclosed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Field.closed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Field.smooth_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Barrier.density_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Barrier.Defining.cutoff_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Barrier.profile_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Barrier.upper_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Barrier.cylinder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Barrier.Outward.ratio_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Barrier.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Barrier.antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Shift.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.det_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Uniform.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Uniform.value_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.minimize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Minimizes.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.grade_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Patch.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.closed_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.harmonic_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.cost_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.cut_converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.global_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Controlled.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.derivative_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Motion.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.upper_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.finite_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.variation_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Differential.stationarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Differential.time_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Differential.Deformations.first_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper.Bochner.Minimum.first_variation_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Motion.reverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.exterior_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.exact_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Periods.trial_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.weighted_decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.factor_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.matrix_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.SmoothNear.choose_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.price_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.Corridor.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.Corridor.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.Corridor.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.Corridor.forth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.domain_decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.Corridor.period_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.period_decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.Band.expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.expanded_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.expanded_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.raised_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.remove_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.regular_decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Rate.det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.inverse_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Rate.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Rate.abs_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Model.Valid.field_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Model.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Model.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Model.penalty_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Model.Regular.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Model.Regular.fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Model.decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.MovingFrame.frame_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.MovingFrame.curvature_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.MovingFrame.Regular.bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.MovingFrame.Regular.metric_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.MovingFrame.Regular.T_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.MovingFrame.Good.volume_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.MovingFrame.Regular.volume_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.MovingFrame.Good.gauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.MovingFrame.Good.torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.MovingFrame.Regular.time_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.MovingFrame.Regular.coeff_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.MovingFrame.Good.normal_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.MovingFrame.Good.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.convex_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.second_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Surface.metric_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Surface.Regular.frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Surface.metric_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Minimum.Family.Band.extend_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Bochner.Model.Regular.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.SmoothBody.contact_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.SmoothBody.tangent_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.SmoothBody.curvature_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.SmoothBody.curvature_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.SmoothBody.rate_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.SmoothBody.cone_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.SmoothBody.smooth_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.immersive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.rescaled_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.interpolate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.positive_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.speed_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.normal_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.domain_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.density_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.minimum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.positive_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.minimum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.point_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.time_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.motion_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.swept_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.volume_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.edge_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.moment_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.part_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Labels.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Labels.midpoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Labels.slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.strict_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.compact_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.scalarClass.labelled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.cost_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.reduced_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.reduced_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.zero_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.scalar_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.energy_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.zero_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ScalarFlux.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ScalarFlux.integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ScalarFlux.short_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ScalarFlux.vary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ScalarFlux.integrated_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ScalarFlux.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ScalarFlux.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ScalarFlux.antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.stereographic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.volume_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.density_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.upper_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.upper_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.jac_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.substitute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.jac_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.ray_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.contact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.spherical_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.area_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.ray_C1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.ray_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.cone_substitute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.law_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.law_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.law_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.RegularAt.second_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.RegularAt.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.form_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.interpolate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.initial_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.radial_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Cover.bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Cover.change_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Cover.metric_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Cover.second_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Cover.energy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Cover.reverse_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Journey.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Pair.radial_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Journey.radial_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Journey.normal_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Journey.Coordinates.pull_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Journey.Coordinates.energy_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Journey.initial_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Journey.final_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Journey.zero_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Journey.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.cost_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.cost_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.cost_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.cost_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.measurable_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.cost_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.regularized_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.full_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.pull_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.pull_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.pullField_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.measurable_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.continuous_pullVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.DeRham.Current.Cycle.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.height_polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.balls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.approx_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.approx_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.Twist.distance_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.Twist.smear_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.Twist.smear_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.twice_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.avg_hess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.hess_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.pull_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.square_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.cost_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.law_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.field_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.radialPull_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.density_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Journey.Coordinates.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.law_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.hess_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.sphere_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.sphere_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.block_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.block_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.block_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.radial_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.fixed_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.smaller_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.multiplier_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.journey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.select_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.transfer_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.common_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.bounded_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.coercive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.period_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.mean_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.value_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.curvature_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.finite_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Seed.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.support_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.moving_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.radial_homotopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Seed.rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.normal_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.jet_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.normal_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.normal_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.pull_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.normal_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.value_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Initial.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Prepared.smooth_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Prepared.conclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.radial_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.normal_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.norm_hess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.RegularGauge.curvature_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Windows.compact_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Windows.Limit.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Windows.Limit.gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Windows.Limit.polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Windows.Limit.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Windows.Limit.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Windows.Limit.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Windows.Limit.mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Windows.strict_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Windows.regularized_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.continuous_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.charge_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.compact_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.dominated_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.weighted_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.cost_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.norm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.l2_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Tube.occurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Tube.supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Tube.region_of_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Tube.gap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Tube.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Control.time_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Control.gradient_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Control.normal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Control.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Control.C1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Control.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Control.symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Control.taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Control.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Converges.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Converges.gradient_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Converges.uniform_grad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Converges.uniform_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Converges.tensor_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Converges.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.closed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Closed.cartan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Closed.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Solution.moll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Ruling.tensor_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Ruling.secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Ruling.integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Ruling.smoothed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Solution.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Estimates.energy_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.gronwall_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Sample.differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Sample.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Sample.sharp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Tube.normal_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.Control.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.path_C1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.integrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Front.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Front.pull_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Front.cost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Front.accumulated_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Front.on_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Approx.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Approx.time_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Approx.constant_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Approx.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Approx.joint_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.on_normals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Quadratic.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Quadratic.weak_subseq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Quadratic.integrated_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Quadratic.lower_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.weak_rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.insertion_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.relative_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.least_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Compound.solve_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Blur.derivative_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Blur.mean_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Blur.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Chords.local_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Chords.Fiber.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Chords.Fiber.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Chords.mean_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Chords.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.domain_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.density_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.disintegrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.Series.from_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.velocity_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.pull_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sections.Coordinate.Band.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.restrict_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.spatial_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.spatial_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.spatial_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.mass_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.mass_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.null_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.marginal_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.marginal_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.common_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Quadratic.vector_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Quadratic.test_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Quadratic.Weak.moving_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Quadratic.Weak.uniform_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Quadratic.composition_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Quadratic.tail_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Quadratic.uncut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.rep_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.jet_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Approx.uniform_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.angular_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.TestRegion.transported_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.spatial_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Approx.spatial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Approx.period_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.area_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.fixed_pull_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.moving_pull_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.dominated_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.normal_dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.ray_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.second_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.pull_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Track.pull_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Approx.initial_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NormalChart.Approx.descends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Sweep.inner_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[leanchecker.log]
+Lean default kernel accepts the solution
+
+[paranoid.log]
+Lean default kernel accepts the solution
+
+[lean4lean.log]
+checked 81694 declarations
+
+[nanoda.log]
+theorem Paper.dar_A : Paper.TheoremA := _
+
+theorem Paper.dar_B : Paper.TheoremB := _
+
+theorem Paper.dar_C : Paper.TheoremC := _
+
+theorem Paper.dar_stability : Paper.Stability := _
+
+theorem Paper.dar_even_sharp : Paper.EvenSharpness := _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 84444 declarations with no errors
+
+[ron.log]
+con-ron: done: parse 3.707s, install 2.627s, check 8.725s, 4 workers t=15.059s
+con-ron: accepted 81697 declarations (--verified)
+
+[leche.log]
+con-leche: done: parse 2.1s, install 5.8s, check 24.7s, 3 workers t=32.8s
+con-leche: accepted 81697 declarations (--verified)
+
+[replay.log]
+replaying Paper
+replaying Paper.RadialCoordinates
+replaying Paper.EndpointArea
+replaying Paper.MinorBounds
+replaying Paper.SecondRemainder
+replaying Paper.ChartCoverage
+replaying Paper.Factors
+replaying Paper.Parameters
+replaying Paper.OrbitCount
+replaying Paper.Balanced
+replaying Paper.StokesMinor
+replaying Paper.Brunn
+replaying Paper.DescentTarget
+replaying Paper.PushLabels
+replaying Paper.CellCover
+replaying Paper.RestrictedSlices
+replaying Paper.MomentKernel
+replaying Paper.SupportPaths
+replaying Paper.SliceConversion
+replaying Paper.CostConvergence
+replaying Paper.BoundedSlopes
+replaying Paper.BandTests
+replaying Paper.Constraints
+replaying Paper.LabelTests
+replaying Paper.PositiveSum
+replaying Paper.MidpointVolumes
+replaying Paper.VerticalSlice
+replaying Paper.RadialArea
+replaying Paper.Localization
+replaying Paper.Vertical
+replaying Paper.DerivativeEstimate
+replaying Paper.GaussTransition
+replaying Paper.AlmostCurvature
+replaying Paper.Friedrichs
+replaying Paper.IntervalSplit
+replaying Paper.ScalarSlope
+replaying Paper.CommonTangent
+replaying Paper.JointArea
+replaying Paper.MinorFlux
+replaying Paper.NerveCurrents
+replaying Paper.PeriodClass
+replaying Paper.MovingPullTest
+replaying Paper.Overlap
+replaying Paper.FinalReduction
+replaying Paper.ChartSmooth
+replaying Paper.WeakOnCompact
+replaying Paper.Score
+replaying Paper.SphereDifferential
+replaying Paper.CechDifferentiation
+replaying Paper.Exterior
+replaying Paper.PartialDerivative
+replaying Paper.SlabSlices
+replaying Paper.DenseProducts
+replaying Paper.AreaVariation
+replaying Paper.SliceInterior
+replaying Paper.RadialJacobian
+replaying Paper.SmoothedInsertion
+replaying Paper.TimeSecondTest
+replaying Paper.DirectionalWeight
+replaying Paper.Density
+replaying Paper.RaisedMoments
+replaying Paper.RadialEnergy
+replaying Paper.CostLower
+replaying Paper.EqualEndpoints
+replaying Paper.Corner
+replaying Paper.TimeDomination
+replaying Paper.DenseSmooth
+replaying Paper.InitialInfimum
+replaying Paper.Transverse
+replaying Paper.TimeBounds
+replaying Paper.AreaAtom
+replaying Paper.OptimalVariation
+replaying Paper.CostSelection
+replaying Paper.JointCompact
+replaying Paper.LocalRotations
+replaying Paper.GradedForms
+replaying Paper.Implication
+replaying Paper.Correlation
+replaying Paper.BandWeight
+replaying Paper.CurvatureEnergy
+replaying Paper.ContactCharts
+replaying Paper.Cylinder
+replaying Paper.GradientKernel
+replaying Paper.PeriodLifts
+replaying Paper.ContactLemma
+replaying Paper.SpatialFormula
+replaying Paper.BoundedTrials
+replaying Paper.OpenGraph
+replaying Paper.StripVolume
+replaying Paper.SlopeCosine
+replaying Paper.CommonShift
+replaying Paper.LineData
+replaying Paper.CorrectedMeshes
+replaying Paper.DirectionMeasure
+replaying Paper.ShiftedSlices
+replaying Paper.ReverseEnergy
+replaying Paper.GoodTimes
+replaying Paper.NormalFrames
+replaying Paper.LabelMass
+replaying Paper.MarkedSection
+replaying Paper.InitialRecords
+replaying Paper.AreaOrder
+replaying Paper.MixedPolynomial
+replaying Paper.FirstOrder
+replaying Paper.GraphGrowth
+replaying Paper.CommonTrial
+replaying Paper.ZeroSum
+replaying Paper.Quantile
+replaying Paper.LineAverages
+replaying Paper.MinkowskiSequences
+replaying Paper.TransitionDensity
+replaying Paper.AngularReduction
+replaying Paper.CurvatureRadius
+replaying Paper.TransitionEnergy
+replaying Paper.LiftedScores
+replaying Paper.SeriesValue
+replaying Paper.LinearJacobian
+replaying Paper.NormalUpper
+replaying Paper.RootChange
+replaying Paper.AverageErrors
+replaying Paper.DerivativeOfPull
+replaying Paper.TimeScaling
+replaying Paper.RightBlock
+replaying Paper.TransferTransport
+replaying Paper.FiniteCharts
+replaying Paper.KernelControl
+replaying Paper.SlopeTranslations
+replaying Paper.FacetMeasure
+replaying Paper.ConeConvergence
+replaying Paper.OpenBounds
+replaying Paper.ConditionalSlices
+replaying Paper.InitialPullLimit
+replaying Paper.RadialForm
+replaying Paper.OptimizedVariation
+replaying Paper.Blend
+replaying Paper.SlopeFiber
+replaying Paper.SmoothExtension
+replaying Paper.NormalJet
+replaying Paper.FaceGraphBorel
+replaying Paper.TaylorCells
+replaying Paper.ContactEnergy
+replaying Paper.SmoothedCartan
+replaying Paper.ConnectionDivergence
+replaying Paper.LevelLower
+replaying Paper.TangentCenters
+replaying Paper.LimitOperators
+replaying Paper.EqualScore
+replaying Paper.SlotBracket
+replaying Paper.WeightedLayer
+replaying Paper.ExteriorRoots
+replaying Paper.ClosedTrials
+replaying Paper.ClosedSmoothing
+replaying Paper.NormalPartition
+replaying Paper.CostApproximation
+replaying Paper.SmoothBounds
+replaying Paper.TimeGraph
+replaying Paper.NormalDensity
+replaying Paper.RightHessian
+replaying Paper.Tiles
+replaying Paper.CommonFaces
+replaying Paper.TimeHessian
+replaying Paper.Band
+replaying Paper.JointRoots
+replaying Paper.RayConvergence
+replaying Paper.ChartCells
+replaying Paper.PeriodTransport
+replaying Paper.SliceBounds
+replaying Paper.SectionData
+replaying Paper.GaussMap
+replaying Paper.GradientBounds
+replaying Paper.FormHomotopy
+replaying Paper.Annulus
+replaying Paper.GaugeDiff
+replaying Paper.InverseRates
+replaying Paper.RowsIntegral
+replaying Paper.ConvolutionSquare
+replaying Paper.RealChange
+replaying Paper.OpenFiberGraph
+replaying Paper.FirstMean
+replaying Paper.PullMeasurability
+replaying Paper.TimeIntegral
+replaying Paper.MinimalLimit
+replaying Paper.PencilProduct
+replaying Paper.SummableErrors
+replaying Paper.FiniteLabels
+replaying Paper.FiberHessian
+replaying Paper.GaugeControl
+replaying Paper.LimitNormals
+replaying Paper.LogTangents
+replaying Paper.MeasureTests
+replaying Paper.MinkowskiPolytopes
+replaying Paper.Entropy
+replaying Paper.TangentPartition
+replaying Paper.BoundaryMeasure
+replaying Paper.TiltHeight
+replaying Paper.CombineSections
+replaying Paper.CommonRectangle
+replaying Paper.UniformCylinder
+replaying Paper.LiftOrder
+replaying Paper.RadiiPositivity
+replaying Paper.LiftDirections
+replaying Paper.StrictEntry
+replaying Paper.SweepCoordinates
+replaying Paper.MovingGauges
+replaying Paper.LabelInverse
+replaying Paper.CostStability
+replaying Paper.NextCoordinate
+replaying Paper.RootConcavity
+replaying Paper.GraphMatrix
+replaying Paper.RadiiSum
+replaying Paper.ScalarRoots
+replaying Paper.ZeroDegree
+replaying Paper.CovariantRate
+replaying Paper.InwardCuts
+replaying Paper.CDFImage
+replaying Paper.ContractionCoordinates
+replaying Paper.TimeFamily
+replaying Paper.FrameCurvature
+replaying Paper.MatrixPullback
+replaying Paper.FirstDensity
+replaying Paper.ExactCoordinates
+replaying Paper.TopExterior
+replaying Paper.TraceApproximation
+replaying Paper.PointwiseIdentity
+replaying Paper.ZerothField
+replaying Paper.ChordPairs
+replaying Paper.Surface
+replaying Paper.ActiveCover
+replaying Paper.TimeMarginal
+replaying Paper.FiberTransfer
+replaying Paper.NormalEnergy
+replaying Paper.Rows
+replaying Paper.SectionPencil
+replaying Paper.TransportConstraints
+replaying Paper.SectionHypotheses
+replaying Paper.RotationMoments
+replaying Paper.Numerical
+replaying Paper.Complementary
+replaying Paper.StrictMargin
+replaying Paper.Patches
+replaying Paper.AngularTests
+replaying Paper.FiberRatio
+replaying Paper.AlmostJacobian
+replaying Paper.Modes
+replaying Paper.RoundedCombinations
+replaying Paper.PencilSummands
+replaying Paper.MovingPatch
+replaying Paper.ExpandedUpper
+replaying Paper.SectionSlots
+replaying Paper.Exponent
+replaying Paper.JointPull
+replaying Paper.Forms
+replaying Paper.InverseConvex
+replaying Paper.RayExpansion
+replaying Paper.Knothe
+replaying Paper.CellTargets
+replaying Paper.PartialChange
+replaying Paper.LevelVolumes
+replaying Paper.ProductCenters
+replaying Paper.ChartMotion
+replaying Paper.NormalEquality
+replaying Paper.VectorClosure
+replaying Paper.ConeVolume
+replaying Paper.Incidence
+replaying Paper.SupportPeriod
+replaying Paper.FirstMinkowski
+replaying Paper.ExteriorMetric
+replaying Paper.SparseSeries
+replaying Paper.DirectionalCalculus
+replaying Paper.LabelMargin
+replaying Paper.RadialHessian
+replaying Paper.Domination
+replaying Paper.FiberSharp
+replaying Paper.WeakBochner
+replaying Paper.InsertionEstimate
+replaying Paper.CurvatureTerm
+replaying Paper.Attainment
+replaying Paper.Perturb
+replaying Paper.CartesianForms
+replaying Paper.AmbientForms
+replaying Paper.ChordIntegral
+replaying Paper.SeparatedLabels
+replaying Paper.TransferredTrial
+replaying Paper.Supporting
+replaying Paper.CoordinateFrames
+replaying Paper.Hodge
+replaying Paper.UpperFatou
+replaying Paper.CostCoercive
+replaying Paper.EulerNerve
+replaying Paper.ContactNerve
+replaying Paper.ProjectedBalls
+replaying Paper.MatrixDeriv
+replaying Paper.MatchLabels
+replaying Paper.GaugeBilinear
+replaying Paper.BandCorrection
+replaying Paper.IntegratedPolynomial
+replaying Paper.Axes
+replaying Paper.OpenMark
+replaying Paper.MatchedMaps
+replaying Paper.PullLimits
+replaying Paper.DiniMonotonicity
+replaying Paper.PeriodAverage
+replaying Paper.TransportData
+replaying Paper.TiltUniqueness
+replaying Paper.WeightedPatch
+replaying Paper.PolynomialFaces
+replaying Paper.SphereMesh
+replaying Paper.TriangularStep
+replaying Paper.AreaTranslations
+replaying Paper.SmoothPullback
+replaying Paper.SmoothBar
+replaying Paper.SignedSlopes
+replaying Paper.SpatialAE
+replaying Paper.AtomicComparison
+replaying Paper.NormalSweep
+replaying Paper.TestComposition
+replaying Paper.NormalDomination
+replaying Paper.Cancellation
+replaying Paper.Unit
+replaying Paper.TiltProjection
+replaying Paper.EnergyTransport
+replaying Paper.VolumeLayer
+replaying Paper.GradeMetric
+replaying Paper.MidpointRigidity
+replaying Paper.WeakSelection
+replaying Paper.SurfaceLimit
+replaying Paper.TransitionDerivative
+replaying Paper.ResidualEstimate
+replaying Paper.SectionMeasures
+replaying Paper.RootSupports
+replaying Paper.SphericalJacobian
+replaying Paper.NullJacobian
+replaying Paper.CommonRecovery
+replaying Paper.RowsArea
+replaying Paper.CompactNet
+replaying Paper.Compound
+replaying Paper.ExteriorPull
+replaying Paper.SectionFamily
+replaying Paper.ConditionalCDF
+replaying Paper.RotateBoundary
+replaying Paper.CostScale
+replaying Paper.SmallDiffeomorphism
+replaying Paper.LimitInequality
+replaying Paper.SweepDifferential
+replaying Paper.Disintegrate
+replaying Paper.GraphConvergence
+replaying Paper.NormalPairing
+replaying Paper.ProductBoundary
+replaying Paper.FrameVolume
+replaying Paper.SupportCone
+replaying Paper.CellIntegrals
+replaying Paper.OutwardVelocity
+replaying Paper.ChartOfSections
+replaying Paper.LaplaceMinor
+replaying Paper.Pencil
+replaying Paper.InitialRecovery
+replaying Paper.CommutatorBound
+replaying Paper.NonzeroMinor
+replaying Paper.SphericalMatrix
+replaying Paper.StrictCells
+replaying Paper.WeightedNecessity
+replaying Paper.Packing
+replaying Paper.SquareMetric
+replaying Paper.Comparison
+replaying Paper.ConnectionJet
+replaying Paper.StereographicForms
+replaying Paper.MinimumCompletion
+replaying Paper.KernelConcentration
+replaying Paper.UniformNormals
+replaying Paper.BoundaryShape
+replaying Paper.HomotopyBound
+replaying Paper.BlockAverage
+replaying Paper.TensorDerivative
+replaying Paper.SupportTransfer
+replaying Paper.SignedParameters
+replaying Paper.Symmetry
+replaying Paper.LocalExtensions
+replaying Paper.FacePresentation
+replaying Paper.Faces
+replaying Paper.ClassClosure
+replaying Paper.ApproximationData
+replaying Paper.DomainDecrease
+replaying Paper.CostTests
+replaying Paper.AverageMinors
+replaying Paper.Localize
+replaying Paper.MinkowskiRigidity
+replaying Paper.InwardPoints
+replaying Paper.SupportDifferential
+replaying Paper.LogCone
+replaying Paper.InterceptMin
+replaying Paper.DirectImage
+replaying Paper.BandFamily
+replaying Paper.Penalty
+replaying Paper.BallAverages
+replaying Paper.Normalize
+replaying Paper.TestedSlopes
+replaying Paper.VariableMultiplier
+replaying Paper.UpperNormals
+replaying Paper.DenseMix
+replaying Paper.NestedNormals
+replaying Paper.RadialCoercivity
+replaying Paper.TangentialCost
+replaying Paper.Stationary
+replaying Paper.MatrixLemma
+replaying Paper.GrowthFactor
+replaying Paper.BallPart
+replaying Paper.MovingFace
+replaying Paper.RegularEnergy
+replaying Paper.Split
+replaying Paper.MetricFlux
+replaying Paper.NormalBasis
+replaying Paper.TensorTests
+replaying Paper.ShapeVariation
+replaying Paper.TensorMean
+replaying Paper.IntervalTest
+replaying Paper.ContractionBound
+replaying Paper.RadialTangent
+replaying Paper.ReturnClass
+replaying Paper.RotationKernel
+replaying Paper.GradientLocality
+replaying Paper.TimeArea
+replaying Paper.RadialNormalEnergy
+replaying Paper.BasisSlices
+replaying Paper.RadialFlux
+replaying Paper.StripNormals
+replaying Paper.SweepMargin
+replaying Paper.Classification
+replaying Paper.Hyperplane
+replaying Paper.MomentBlocks
+replaying Paper.FormCurrents
+replaying Paper.FluxExhaustion
+replaying Paper.ExposedPoint
+replaying Paper.BochnerDivergence
+replaying Paper.TiltBasis
+replaying Paper.ModelValues
+replaying Paper.JointMetric
+replaying Paper.PositiveDegree
+replaying Paper.SpatialMeasurable
+replaying Paper.FacetBrunn
+replaying Paper.ComponentVariation
+replaying Paper.BySegments
+replaying Paper.PrincipalCurvature
+replaying Paper.Loss
+replaying Paper.BallPartition
+replaying Paper.ScalarMass
+replaying Paper.TestTransport
+replaying Paper.EqualitySummands
+replaying Paper.ChartColumns
+replaying Paper.DirectionalCurvature
+replaying Paper.BoundarySegments
+replaying Paper.ConditionalMarginal
+replaying Paper.FiberCompare
+replaying Paper.ModeLimit
+replaying Paper.CechDescent
+replaying Paper.RegularContact
+replaying Paper.ConeGeometry
+replaying Paper.MovingTests
+replaying Paper.SmoothExhaustion
+replaying Paper.InverseSweep
+replaying Paper.SphericalGrowth
+replaying Paper.SphericalMeasures
+replaying Paper.SectionLimit
+replaying Paper.CompactFlux
+replaying Paper.TiltContinuity
+replaying Paper.MovingSurface
+replaying Paper.BandFiber
+replaying Paper.Descent
+replaying Paper.MeasuredStep
+replaying Paper.SelectFace
+replaying Paper.PrescribedMass
+replaying Paper.AxesBorel
+replaying Paper.WeightedFiber
+replaying Paper.FaceEstimates
+replaying Paper.InnerMatrix
+replaying Paper.BaseVariation
+replaying Paper.AveragedGauge
+replaying Paper.SmoothTests
+replaying Paper.CechPairing
+replaying Paper.FiberSecant
+replaying Paper.MinimalSolution
+replaying Paper.FirstVariationSign
+replaying Paper.RadialClass
+replaying Paper.SweepJacobian
+replaying Paper.RemoveSmall
+replaying Paper.CompactHull
+replaying Paper.WeakFields
+replaying Paper.ShapeEstimate
+replaying Paper.OpenLayer
+replaying Paper.AreaBrunn
+replaying Paper.RotationLimit
+replaying Paper.SmoothedHessian
+replaying Paper.FiberMean
+replaying Paper.RayFormula
+replaying Paper.ThinVariation
+replaying Paper.TiltIntegration
+replaying Paper.SlabJacobian
+replaying Paper.LogMass
+replaying Paper.MixedScale
+replaying Paper.GradeProjection
+replaying Paper.Segments
+replaying Paper.TransportControl
+replaying Paper.VanishingCorrection
+replaying Paper.InversePull
+replaying Paper.Homogeneous
+replaying Paper.CutEnergy
+replaying Paper.Readings
+replaying Paper.ParityKernel
+replaying Paper.SectionReference
+replaying Paper.DensityRatio
+replaying Paper.SlabMap
+replaying Paper.ContinuousCosts
+replaying Paper.WindowLimits
+replaying Paper.SurfaceGeometry
+replaying Paper.ReducedEnergy
+replaying Paper.GaugeRecovery
+replaying Paper.OpenSector
+replaying Paper.Average
+replaying Paper.Lifts
+replaying Paper.JointTrial
+replaying Paper.TestRectangle
+replaying Paper.Radial
+replaying Paper.ProjectedLaw
+replaying Paper.InitialGeometry
+replaying Paper.OuterLimit
+replaying Paper.SmoothRotation
+replaying Paper.NormalReference
+replaying Paper.MetricDrift
+replaying Paper.MetricModel
+replaying Paper.SpatialCost
+replaying Paper.ScalarMidpoint
+replaying Paper.PatchDensity
+replaying Paper.NerveCarriers
+replaying Paper.PeriodTimes
+replaying Paper.LawBounds
+replaying Paper.SquareCompletion
+replaying Paper.Lists
+replaying Paper.PeakLip
+replaying Paper.PolarGauge
+replaying Paper.MeshTransfer
+replaying Paper.PositiveFields
+replaying Paper.CechConstants
+replaying Paper.SquareProducts
+replaying Paper.MixedCover
+replaying Paper.BandNormalized
+replaying Paper.HorizontalRows
+replaying Paper.ChartVolume
+replaying Paper.RaisedLimit
+replaying Paper.AlternatingIndices
+replaying Paper.SmoothJacobian
+replaying Paper.JohnBound
+replaying Paper.BoundaryLimit
+replaying Paper.NormalMinimum
+replaying Paper.DominatedPull
+replaying Paper.Fixed
+replaying Paper.JointClosed
+replaying Paper.FixedPullTest
+replaying Paper.CoordinateSelection
+replaying Paper.SegmentArea
+replaying Paper.ImageEstimate
+replaying Paper.NormalCorrection
+replaying Paper.PositiveGrid
+replaying Paper.TensorIntegral
+replaying Paper.GaugeCollar
+replaying Paper.PowerLaw
+replaying Paper.BandChoice
+replaying Paper.WeightedDecrease
+replaying Paper.CancelMoments
+replaying Paper.StripLimits
+replaying Paper.SupportSelection
+replaying Paper.KernelLimits
+replaying Paper.Cyclic
+replaying Paper.SlicesNull
+replaying Paper.Blaschke
+replaying Paper.RecordStep
+replaying Paper.Summand
+replaying Paper.PlaneLines
+replaying Paper.RadialMultiplier
+replaying Paper.Commutator
+replaying Paper.BoundaryWeight
+replaying Paper.LevelIncrements
+replaying Paper.VolumeMaximizer
+replaying Paper.BandHessian
+replaying Paper.RotationGroup
+replaying Paper.Circular
+replaying Paper.CompatibleGeometry
+replaying Paper.BlockBound
+replaying Paper.Shell
+replaying Paper.MainTheorems
+replaying Paper.JetCartan
+replaying Paper.CoefficientLimits
+replaying Paper.SweepControl
+replaying Paper.Mollifier
+replaying Paper.RegularizedLimit
+replaying Paper.ClosedContacts
+replaying Paper.AreaScaling
+replaying Paper.LogRatio
+replaying Paper.TestStability
+replaying Paper.CompleteBlock
+replaying Paper.RoundedApproximation
+replaying Paper.Area
+replaying Paper.HessianExtension
+replaying Paper.RescaledNormal
+replaying Paper.TestPairing
+replaying Paper.SmoothedField
+replaying Paper.Tangent
+replaying Paper.PrincipalEnergies
+replaying Paper.SampleGraphs
+replaying Paper.PolynomialTransfer
+replaying Paper.PowerEquality
+replaying Paper.FluxSquares
+replaying Paper.Orthant
+replaying Paper.FiberDensity
+replaying Paper.SlabCoverage
+replaying Paper.CommonAverages
+replaying Paper.TransitionMetric
+replaying Paper.CriticalDirection
+replaying Paper.FaceMean
+replaying Paper.RadialBump
+replaying Paper.LevelFamily
+replaying Paper.SmoothedSegment
+replaying Paper.JointSolution
+replaying Paper.Moving
+replaying Paper.IntegralPairing
+replaying Paper.MomentInterpolation
+replaying Paper.ConvexFilling
+replaying Paper.JointUpper
+replaying Paper.OuterWeight
+replaying Paper.AxialCoordinates
+replaying Paper.UniformGradients
+replaying Paper.ExhaustedBochner
+replaying Paper.FrameMetric
+replaying Paper.BoundaryMoment
+replaying Paper.Grid
+replaying Paper.SignedLocality
+replaying Paper.SlabVolumes
+replaying Paper.RankTests
+replaying Paper.InverseForm
+replaying Paper.SlotCommutators
+replaying Paper.FormBasis
+replaying Paper.UpperGraph
+replaying Paper.Clearance
+replaying Paper.InitialPositivity
+replaying Paper.AnalyticImplicit
+replaying Paper.ExtendPencil
+replaying Paper.Zonotope
+replaying Paper.InverseContinuity
+replaying Paper.TerminalTrials
+replaying Paper.SymmetricConnection
+replaying Paper.PeriodExtension
+replaying Paper.Minimum
+replaying Paper.FiberLaw
+replaying Paper.Energy
+replaying Paper.SmoothApproximation
+replaying Paper.WeightedInequality
+replaying Paper.PeriodEstimate
+replaying Paper.Labels
+replaying Paper.Translate
+replaying Paper.SpherePeriods
+replaying Paper.BlendArea
+replaying Paper.InitialClass
+replaying Paper.CliffordAction
+replaying Paper.MinorCancellation
+replaying Paper.ClosedLimit
+replaying Paper.ChartDegree
+replaying Paper.Generators
+replaying Paper.GraphSlope
+replaying Paper.SlopeLabel
+replaying Paper.RadialBounds
+replaying Paper.KernelRatio
+replaying Paper.RotateTensor
+replaying Paper.SpatialBlock
+replaying Paper.SmoothComposition
+replaying Paper.SumLimit
+replaying Paper.ConeBounds
+replaying Paper.CompactCosts
+replaying Paper.CylinderDerivative
+replaying Paper.Covariance
+replaying Paper.Compression
+replaying Paper.SectionMeasurable
+replaying Paper.Reverse
+replaying Paper.Chord
+replaying Paper.DifferentialCoordinates
+replaying Paper.RecordArea
+replaying Paper.TiltVariations
+replaying Paper.BlockQuadratic
+replaying Paper.CostVariation
+replaying Paper.RationalBasis
+replaying Paper.IntegralEstimate
+replaying Paper.GaugeHessian
+replaying Paper.DensePlanes
+replaying Paper.InverseJetLimit
+replaying Paper.SelectedTrial
+replaying Paper.MeanSquareDensity
+replaying Paper.Determination
+replaying Paper.SmoothForms
+replaying Paper.TimeDerivative
+replaying Paper.SweepIntegration
+replaying Paper.WeakVariableTest
+replaying Paper.Marginal
+replaying Paper.MatchedPull
+replaying Paper.NormalTruncation
+replaying Paper.NormalSum
+replaying Paper.SimultaneousRays
+replaying Paper.Convolution
+replaying Paper.LiftTests
+replaying Paper.MissingDirection
+replaying Paper.JointBound
+replaying Paper.PathContinuity
+replaying Paper.WholeMark
+replaying Paper.EnergyOnRows
+replaying Paper.CovariantSum
+replaying Paper.ExteriorJacobian
+replaying Paper.CombinationLimits
+replaying Paper.CommonForm
+replaying Paper.ResidualData
+replaying Paper.JointFactor
+replaying Paper.Adjust
+replaying Paper.ProductOverlap
+replaying Paper.GraphJets
+replaying Paper.MarkedLine
+replaying Paper.WeightedTransport
+replaying Paper.OrdinaryEquality
+replaying Paper.FiberLine
+replaying Paper.Boxes
+replaying Paper.PositiveWeights
+replaying Paper.GraphHessian
+replaying Paper.AveragedSupport
+replaying Paper.IntersectionCenters
+replaying Paper.Residual
+replaying Paper.Frame
+replaying Paper.ReducedWitness
+replaying Paper.LawScaling
+replaying Paper.ChartPeriods
+replaying Paper.Thin
+replaying Paper.FiberVolume
+replaying Paper.MatrixTesting
+replaying Paper.Rate
+replaying Paper.TransportDifferential
+replaying Paper.BandSamples
+replaying Paper.GraphIntegral
+replaying Paper.BlockLimit
+replaying Paper.ContactFamily
+replaying Paper.UpperCoordinates
+replaying Paper.SectionRays
+replaying Paper.NormalMotion
+replaying Paper.EqualBlocks
+replaying Paper.AnalyticMinimum
+replaying Paper.ConvexOrder
+replaying Paper.Records
+replaying Paper.NormalSlab
+replaying Paper.RadiiMatrix
+replaying Paper.LastSubstitution
+replaying Paper.SplitFrame
+replaying Paper.BochnerBound
+replaying Paper.Ellipsoid
+replaying Paper.Relabel
+replaying Paper.Foundation
+replaying Paper.SlopeBounds
+replaying Paper.ConvexHessian
+replaying Paper.ProjectedInteriors
+replaying Paper.AngularEnergy
+replaying Paper.SmoothPolynomial
+replaying Paper.IntegratedSegment
+replaying Paper.UniformTangent
+replaying Paper.Hessian
+replaying Paper.GeometricMean
+replaying Paper.Simultaneous
+replaying Paper.SimpleReduction
+replaying Paper.TiltedArea
+replaying Paper.Closest
+replaying Paper.Round
+replaying Paper.TestContraction
+replaying Paper.ChartLaws
+replaying Paper.NormalJets
+replaying Paper.CountNormals
+replaying Paper.SlicePadding
+replaying Paper.RoundedSections
+replaying Paper.AreaWork
+replaying Paper.LogEnergy
+replaying Paper.ParameterIntegral
+replaying Paper.ConstantPull
+replaying Paper.JointDensity
+replaying Paper.Stability
+replaying Paper.RecordCutoff
+replaying Paper.LogDensity
+replaying Paper.WeakCoordinates
+replaying Paper.OutwardBand
+replaying Paper.Facets
+replaying Paper.NormalMember
+replaying Paper.BandSlopes
+replaying Paper.Statement
+replaying Paper.FaceBounds
+replaying Paper.RadialDerivative
+replaying Paper.IncidencePair
+replaying Paper.MinorApproximation
+replaying Paper.HessianMix
+replaying Paper.TiltFubini
+replaying Paper.RodLift
+replaying Paper.ThinPatches
+replaying Paper.VolumePolynomial
+replaying Paper.HeightComparison
+replaying Paper.CoefficientFields
+replaying Paper.Raise
+replaying Paper.CarriedPeriods
+replaying Paper.LabelDerivative
+replaying Paper.SlabRegularity
+replaying Paper.AngularPartition
+replaying Paper.HarmonicMinimum
+replaying Paper.TimeSupports
+replaying Paper.SmoothParametrization
+replaying Paper.PositiveSlots
+replaying Paper.LipschitzStokes
+replaying Paper.MetricChange
+replaying Paper.NormalCompactness
+replaying Paper.SymmetricGraph
+replaying Paper.MatrixValues
+replaying Paper.DualDivergence
+replaying Paper.TimeAllowance
+replaying Paper.PeriodRestriction
+replaying Paper.LevelShift
+replaying Paper.Generic
+replaying Paper.SpatialNull
+replaying Paper.ContactCohomology
+replaying Paper.RayFields
+replaying Paper.Curvature
+replaying Paper.RadiiNeighborhood
+replaying Paper.LevelOrder
+replaying Paper.ParametricMetric
+replaying Paper.Sections
+replaying Paper.UniformDisks
+replaying Paper.CutoffIntegral
+replaying Paper.FaceVelocity
+replaying Paper.NormalChart
+replaying Paper.WeakMinors
+replaying Paper.FrameConnections
+replaying Paper.ScalarForms
+replaying Paper.BendingIntegral
+replaying Paper.FrameRates
+replaying Paper.ExtendedCost
+replaying Paper.SectionPolynomial
+replaying Paper.StereographicChart
+replaying Paper.ShelteredCenters
+replaying Paper.IntegralGronwall
+replaying Paper.TwoNormals
+replaying Paper.HessianCoordinates
+replaying Paper.Projection
+replaying Paper.MongeDensity
+replaying Paper.FaceReference
+replaying Paper.ConvolvedDerivative
+replaying Paper.WeakTests
+replaying Paper.MatrixConvergence
+replaying Paper.LineInequality
+replaying Paper.ConeTest
+replaying Paper.SolidNormals
+replaying Paper.Roof
+replaying Paper.MeasurableInverse
+replaying Paper.LocalTests
+replaying Paper.GaugeBalls
+replaying Paper.StableDomains
+replaying Paper.EntireSeries
+replaying Paper.Modify
+replaying Paper.ExteriorVelocity
+replaying Paper.Uniqueness
+replaying Paper.RecordLimit
+replaying Paper.FixedEquality
+replaying Paper.InvertRadii
+replaying Paper.ProjectedData
+replaying Paper.Design
+replaying Paper.Cutoff
+replaying Paper.ExteriorSlots
+replaying Paper.Gauge
+replaying Paper.RowFibers
+replaying Paper.Body
+replaying Paper.FromPolynomials
+replaying Paper.IncidenceSum
+replaying Paper.MetricField
+replaying Paper.ChartComparison
+replaying Paper.MovingRays
+replaying Paper.ChartExtensions
+replaying Paper.EnergyDiff
+replaying Paper.Contact
+replaying Paper.CosineProjection
+replaying Paper.LinePropagation
+replaying Paper.Transfer
+replaying Paper.MeanRate
+replaying Paper.TrivialTransport
+replaying Paper.IntegratedBochner
+replaying Paper.Active
+replaying Paper.ProductFields
+replaying Paper.CycleTransport
+replaying Paper.CommonReference
+replaying Paper.ContactPath
+replaying Paper.GaugeDifference
+replaying Paper.LevelDistribution
+replaying Paper.SquareNorm
+replaying Paper.DiskSection
+replaying Paper.PullContraction
+replaying Paper.HighDegree
+replaying Paper.DensityField
+replaying Paper.Lexicographic
+replaying Paper.RotationAverage
+replaying Paper.PairSections
+replaying Paper.FiberDomain
+replaying Paper.MetricDerivative
+replaying Paper.TiltSliceRoots
+replaying Paper.SmoothBodies
+replaying Paper.LocalPairing
+replaying Paper.RadialRegularity
+replaying Paper.TiltSupports
+replaying Paper.RootDensities
+replaying Paper.CechContraction
+replaying Paper.SharpScale
+replaying Paper.SmoothClosed
+replaying Paper.DensityWords
+replaying Paper.SimplexCorrection
+replaying Paper.InverseVelocity
+replaying Paper.VolumeRate
+replaying Paper.TiltCoordinates
+replaying Paper.SectionTests
+replaying Paper.NormalApproximation
+replaying Paper.SmoothGauss
+replaying Paper.BandTimeline
+replaying Paper.TopTransfer
+replaying Paper.ChartJacobian
+replaying Paper.DensityLocality
+replaying Paper.SliceMarginal
+replaying Paper.PositivePolynomial
+replaying Paper.Change
+replaying Paper.Approximation
+replaying Paper.RotationContinuity
+replaying Paper.SlopeControl
+replaying Paper.SineKernel
+replaying Paper.ProjectedSector
+replaying Paper.Tests
+replaying Paper.RadialSubstitution
+replaying Paper.WeakPeriods
+replaying Paper.BandMeasurability
+replaying Paper.GradientLimit
+replaying Paper.Continuity
+replaying Paper.RemoveTruncation
+replaying Paper.EndpointLimit
+replaying Paper.Scalar
+replaying Paper.OpenFaces
+replaying Paper.VariationComparison
+replaying Paper.SectionJet
+replaying Paper.CommonDescent
+replaying Paper.Divergence
+replaying Paper.JointEnergy
+replaying Paper.DensityOrder
+replaying Paper.SliceOrder
+replaying Paper.LawOrder
+replaying Paper.JohnInvariant
+replaying Paper.RemoveCosine
+replaying Paper.UniformTransversality
+replaying Paper.Decomposable
+replaying Paper.FrameBlocks
+replaying Paper.WeakTesting
+replaying Paper.MeanIntegral
+replaying Paper.ExteriorCoordinates
+replaying Paper.PeriodPath
+replaying Paper.LogEstimate
+replaying Paper.Isotropy
+replaying Paper.SlopeSphere
+replaying Paper.ScaledKernel
+replaying Paper.ScalarBrunn
+replaying Paper.GaugeInverse
+replaying Paper.Cofactors
+replaying Paper.AverageBounds
+replaying Paper.CenteredVariation
+replaying Paper.PointBalance
+replaying Paper.DensityDirections
+replaying Paper.Oblique
+replaying Paper.SlopeCutoffs
+replaying Paper.CompactMatrix
+replaying Paper.SliceIntegral
+replaying Paper.TensorLimit
+replaying Paper.Centers
+replaying Paper.DualSlope
+replaying Paper.ParitySpaces
+replaying Paper.Extrusion
+replaying Paper.SmoothDeterminant
+replaying Paper.TransportPath
+replaying Paper.FiberConstancy
+replaying Paper.SpatialPeriods
+replaying Paper.LevelRange
+replaying Paper.MovingEnergy
+replaying Paper.ExhaustCells
+replaying Paper.ComplexMoments
+replaying Paper.MetricTime
+replaying Paper.BaseLimit
+replaying Paper.StraightLineForms
+replaying Paper.CurrentPairing
+replaying Paper.SectionSlope
+replaying Paper.MixedDensity
+replaying Paper.DifferentialMinor
+replaying Paper.FreeCover
+replaying Paper.MeasuredLift
+replaying Paper.HausdorffSmoothing
+replaying Paper.SpatialRestriction
+replaying Paper.FiniteSupports
+replaying Paper.FinitePullback
+replaying Paper.FaceSections
+replaying Paper.Weighted
+replaying Paper.WeakDivergence
+replaying Paper.TimeLimit
+replaying Paper.Actives
+replaying Paper.WeakSupport
+replaying Paper.JointDisintegration
+replaying Paper.UniformPull
+replaying Paper.PolarShape
+replaying Paper.RadialDomains
+replaying Paper.Stationarity
+replaying Paper.IntegratedMatrix
+replaying Paper.Envelope
+replaying Paper.Signs
+
+[Full dependency audit, standalone Lean source]
+import Paper
+import Lean
+open Lean Lean.Elab.Command
+
+set_option maxHeartbeats 120000000 in
+run_cmd do
+  let env ← getEnv
+  let allowed := #[`propext, `Classical.choice, `Quot.sound]
+  let mut project : NameSet := {}
+  let mut reached : NameSet := {}
+  let mut fromBodies : NameSet := {}
+  let mut fromIndex : NameSet := {}
+  let mut theorems := 0
+  let mut count := 0
+  let mut stack : Array Name := #[]
+  for (mod, data) in env.header.moduleNames.zip env.header.moduleData do
+    if mod.getRoot != `Paper then continue
+    count := count + 1
+    for n in data.constNames do
+      if project.contains n then continue
+      let some c := env.find? n | throwError m!"unavailable project declaration {n}"
+      if c.isUnsafe || c.isAxiom then throwError m!"unexpected declaration {n}"
+      if c.isTheorem then theorems := theorems + 1
+      project := project.insert n
+      stack := stack.push n
+      for a in ← collectAxioms n do
+        unless allowed.contains a do throwError m!"unexpected indexed axiom {a} in {n}"
+        fromIndex := fromIndex.insert a
+  let mut i := 0
+  while i < stack.size do
+    let n := stack[i]!
+    i := i + 1
+    if reached.contains n then continue
+    reached := reached.insert n
+    let some c := env.find? n | throwError m!"unavailable dependency {n}"
+    if c.isAxiom then
+      unless allowed.contains n do throwError m!"unexpected axiom in proof terms {n}"
+      fromBodies := fromBodies.insert n
+    for m in c.getUsedConstantsAsSet do
+      if !reached.contains m then stack := stack.push m
+  for a in allowed do
+    unless fromIndex.contains a && fromBodies.contains a do throwError "different axiom sets"
+  IO.println s!"Project modules                         {count}"
+  IO.println s!"Local declarations including generated  {project.size}"
+  IO.println s!"Theorem constants including generated    {theorems}"
+  IO.println s!"Transitive declarations inspected       {reached.size}"
+  IO.println "Project axioms or unsafe declarations    0"
+  IO.println "Axioms from the Lean index               propext, Classical.choice, Quot.sound"
+  IO.println "Axioms from the direct traversal         propext, Classical.choice, Quot.sound"
+
+[Standalone formula audit, optional Lean source until end of file]
+import Paper
+
+open MeasureTheory Set
+open scoped Pointwise RealInnerProductSpace symmDiff
+noncomputable section
+namespace FormulaCheck
+abbrev V (d : ℕ) := EuclideanSpace ℝ (Fin d)
+variable {d : ℕ}
+def body (P : Set (V d)) := IsCompact P ∧ Convex ℝ P ∧ (interior P).Nonempty
+def atOrigin (P : Set (V d)) := IsCompact P ∧ Convex ℝ P ∧ 0 ∈ interior P
+def recenter (P : Set (V d)) := -(⨍ x in P, x ∂volume) +ᵥ P
+def M (P Q : Set (V d)) := ⨆ z : V d, volume.real (P ∩ (z +ᵥ Q))
+def centeredM (P Q : Set (V d)) := volume.real (recenter P ∩ recenter Q)
+def R (d : ℕ) (a : ℝ) := a ^ ((d:ℝ)⁻¹)
+def F (P Q : Set (V d)) (x : ℝ) :=
+  R d x + R d (volume.real P * volume.real Q / x)
+def Z (P : Set (V d)) := ⨅ ξ : V d, ∫ x in P, Real.exp ⟪ξ,x⟫ ∂volume
+
+theorem A (hd : 0 < d) (P Q : Set (V d)) (hP : body P) (hQ : body Q) :
+    R d (volume.real (P+Q)) ≥ F P Q (centeredM P Q) ∧
+    F P Q (centeredM P Q) ≥ F P Q (M P Q) ∧
+    (F P Q (M P Q) = F P Q (centeredM P Q) ↔ M P Q = centeredM P Q) ∧
+    0 < centeredM P Q ∧ centeredM P Q ≤ M P Q ∧
+    IsGreatest (range (fun z : V d => volume.real (P ∩ (z +ᵥ Q)))) (M P Q) := by
+  obtain ⟨a,b,c,e,f,g⟩ := Paper.dar_A d hd P Q hP hQ
+  exact ⟨f,e,g,a,b,c⟩
+
+theorem B (hd : 0 < d) (P Q : Set (V d)) (hP : atOrigin P) (hQ : atOrigin Q) :
+    R d (Z (P+Q)) ≥ R d (Z (P ∩ Q)) + R d (Z P * Z Q / Z (P ∩ Q)) ∧
+    0 < Z (P ∩ Q) := by
+  obtain ⟨a,b⟩ := Paper.dar_B d hd P Q hP hQ
+  exact ⟨b,a⟩
+
+theorem minimum (P : Set (V d)) (hP : atOrigin P) :
+    0 < Z P ∧ ∃! ξ : V d, (∫ x in P, Real.exp ⟪ξ,x⟫ ∂volume) = Z P :=
+  ⟨(Paper.psi_minimum volume (K:=P) hP).1,Paper.unique_minimum volume hP⟩
+
+def factor (b : Bool) (E : Submodule ℝ (V d)) (U : Set (V d)) :=
+  IsCompact U ∧ Convex ℝ U ∧ U ⊆ (E : Set (V d)) ∧
+  (0 : E) ∈ interior {y : E | (y : V d) ∈ U} ∧
+  (b = true → (⨍ y in {y : E | (y : V d) ∈ U}, y ∂volume) = 0)
+def pattern (b : Bool) (P Q : Set (V d)) :=
+  (∃ a : ℝ, 0 < a ∧ Q = a • P) ∨
+  ∃ (E G : Submodule ℝ (V d)) (U W : Set (V d)) (r : ℝ),
+    IsCompl E G ∧ E ≠ ⊥ ∧ G ≠ ⊥ ∧ 0 < r ∧ r < 1 ∧
+    factor b E U ∧ factor b G W ∧ P = U + r • W ∧ Q = r • U + W
+
+theorem C_weighted (hd : 0 < d) (P Q : Set (V d)) (hP : atOrigin P) (hQ : atOrigin Q) :
+    R d (Z (P + Q)) = R d (Z (P ∩ Q)) + R d (Z P * Z Q / Z (P ∩ Q)) ↔
+      pattern false P Q :=
+  Paper.dar_C.1 d hd P Q hP hQ
+
+theorem C_volume (hd : 0 < d) (P Q : Set (V d)) (hP : body P) (hQ : body Q) :
+    (R d (volume.real (P+Q)) = F P Q (centeredM P Q) ↔
+      pattern true (recenter P) (recenter Q)) ∧
+    (R d (volume.real (P+Q)) = F P Q (M P Q) ↔
+      pattern true (recenter P) (recenter Q)) :=
+  Paper.dar_C.2 d hd P Q hP hQ
+
+def D (P Q : Set (V d)) := volume.real (recenter P ∆ recenter Q)
+def eps (P Q : Set (V d)) := R d (volume.real (((2:ℝ)⁻¹) • (P+Q))) - 1
+def nonlinear (d : ℕ) (D : ℝ) :=
+  (1-R d (1-D/2))^2 / (2*R d (1-D/2))
+def inv (d : ℕ) (ε : ℝ) :=
+  2*(1 - (1+ε - Real.sqrt (ε*(2+ε)))^d)
+
+theorem stability (hd : 0 < d) (P Q : Set (V d)) (hP : body P) (hQ : body Q)
+    (vP : volume.real P = 1) (vQ : volume.real Q = 1) :
+    eps P Q ≥ nonlinear d (D P Q) ∧
+    nonlinear d (D P Q) ≥ (D P Q)^2 / (8*(d:ℝ)^2) ∧
+    D P Q ≤ inv d (eps P Q) ∧
+    (D P Q > 0 → (D P Q)^2 / (8*(d:ℝ)^2) < nonlinear d (D P Q)) ∧
+    ∀ t : ℝ, 0 ≤ t → t ≤ 1 →
+      R d (volume.real ((1-t) • P + t • Q)) - 1 ≥ min t (1-t)*(D P Q)^2/(4*(d:ℝ)^2) := by
+  obtain ⟨_,_,a,b,c,e,f⟩ := Paper.dar_stability d hd P Q hP hQ vP vQ
+  exact ⟨b,a,e,c,fun t h₀ h₁ => (f t h₀ h₁).1.trans (f t h₀ h₁).2⟩
+
+def witnesses (d : ℕ) (x y : ℝ) :=
+  ∃ P Q : Set (V d), body P ∧ body Q ∧ volume.real P = 1 ∧ volume.real Q = 1 ∧
+    D P Q = x ∧ eps P Q = y
+
+theorem sharp (hd : 0 < d) (he : Even d) :
+    (∀ x : ℝ, 0 ≤ x → x < 2 → witnesses d x (nonlinear d x)) ∧
+    (∀ y : ℝ, 0 ≤ y → witnesses d (inv d y) y) ∧
+    ∀ c : ℝ, 1/(8*(d:ℝ)^2) < c →
+      ∃ x y : ℝ, 0 < x ∧ witnesses d x y ∧ y < c*x^2 :=
+  Paper.dar_even_sharp d hd he
+
+#print axioms A
+#print axioms B
+#print axioms minimum
+#print axioms C_weighted
+#print axioms C_volume
+#print axioms stability
+#print axioms sharp
+#print axioms Paper.dar_conjecture
+end FormulaCheck
+end
